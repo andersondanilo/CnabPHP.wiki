@@ -19,8 +19,11 @@ Esta opção não é necessária para boletos sem registros, porém enviando par
 
 ## Instalando o CnabPHP
 
+```bash
+composer require andersondanilo/cnab_php
+``` 
 
-## Eu não usava o composer
+### Eu não usava o composer
 
 Para instalar a biblioteca você vai ter que ter instalado no seu computador o composer, o que é o composer? consulte em: https://getcomposer.org/doc/00-intro.md
 
