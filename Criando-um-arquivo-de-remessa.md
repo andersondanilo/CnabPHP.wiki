@@ -8,6 +8,7 @@ Um detalhe é um boleto, mas você pode ter diversas ações para este boleto, p
 - Pedido de Baixa (Significa que o cliente pagou a dívida diretamente a você, portanto o banco pode descartar o registro deste boleto)
 - Protestar (Protesta o boleto manualmente)
 - Diversas outras opções estão disponíveis na documentação que o banco oferece.
+- Outras opções de acordo com o seu banco.
 
 ### Porque eu devo enviar o boleto para o banco?
 
