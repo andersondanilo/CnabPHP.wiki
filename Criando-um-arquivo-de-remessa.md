@@ -1,7 +1,6 @@
-## Instalando a biblioteca
-Para instalar a biblioteca você vai ter que ter instalado no seu computador o composer, o que é o composer? consulte em: https://getcomposer.org/doc/00-intro.md
+## Eu não usava o composer
 
-# Eu não usava o composer
+Para instalar a biblioteca você vai ter que ter instalado no seu computador o composer, o que é o composer? consulte em: https://getcomposer.org/doc/00-intro.md
 
 Agora você vai ter que usar, após instalar segundo as instruções no site, execute o seguinte comando:
 
