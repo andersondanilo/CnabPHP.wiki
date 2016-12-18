@@ -1,0 +1,8 @@
+### Banco do brasil
+
+**Cnab240:** http://www.bb.com.br/docs/pub/emp/empl/dwn/CbrVer04BB.pdf
+
+### Caixa
+
+**Cnab240 - Sigcb:** http://www.caixa.gov.br/Downloads/cobranca-caixa/Manual_Leiaute_CNAB240_SIGCB.pdf
+**Cnab400 - Sigcb:** http://www.caixa.gov.br/Downloads/cobranca-caixa/Manual_Leiaute_CNAB400_SIGCB.pdf
