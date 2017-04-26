@@ -68,7 +68,7 @@ $arquivo->configure(array(
 
 // você pode adicionar vários boletos em uma remessa
 $arquivo->insertDetalhe(array(
-    'codigo_ocorrencia' => 1, // 1 = Entrada de título, futuramente poderemos ter uma constante
+    'codigo_de_ocorrencia' => 1, // 1 = Entrada de título, futuramente poderemos ter uma constante
     'nosso_numero'      => '1234567',
     'numero_documento'  => '1234567',
     'carteira'          => '109',
